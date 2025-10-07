@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://c34sctuv16msy"]
+
+[ext_resource type="Script" uid="uid://054sbs20ft26" path="res://script/cell.gd" id="1_3rvp0"]
+
+[node name="Button" type="Button"]
+offset_right = 8.0
+offset_bottom = 8.0
+script = ExtResource("1_3rvp0")
