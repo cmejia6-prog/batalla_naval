@@ -1,0 +1,45 @@
+[gd_scene load_steps=2 format=3 uid="uid://bjyu8u1ts05nn"]
+
+[ext_resource type="PackedScene" uid="uid://btem08vjphnl5" path="res://scenes/Board.tscn" id="1_ibkli"]
+
+[node name="Game" type="Node2D"]
+
+[node name="BoardPñayer" parent="." instance=ExtResource("1_ibkli")]
+position = Vector2(200, 200)
+
+[node name="BoardEnemy" parent="." instance=ExtResource("1_ibkli")]
+
+[node name="HUD" type="CanvasLayer" parent="."]
+
+[node name="TurnLabel" type="Label" parent="HUD"]
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="CoinsLabel" type="Label" parent="HUD"]
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="Attackbttons" type="HBoxContainer" parent="HUD"]
+clip_contents = true
+offset_left = 50.0
+offset_top = 500.0
+offset_right = 90.0
+offset_bottom = 540.0
+
+[node name="NormalButton" type="TextureButton" parent="HUD/Attackbttons"]
+layout_mode = 2
+
+[node name="RadarButton" type="TextureButton" parent="HUD/Attackbttons"]
+layout_mode = 2
+
+[node name="AreaButton" type="TextureButton" parent="HUD/Attackbttons"]
+layout_mode = 2
+
+[node name="UltiButton" type="TextureButton" parent="HUD/Attackbttons"]
+layout_mode = 2
+
+[node name="BackToMenu" type="TextureButton" parent="HUD"]
+offset_left = 1000.0
+offset_top = 20.0
+offset_right = 1040.0
+offset_bottom = 60.0
